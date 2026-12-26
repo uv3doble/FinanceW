@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://raw.githubusercontent.com/uv3doble/FinanceW/main/docs/media/FinanceW.mp4"><img src="docs/media/financew.webp" width="100%" alt="Recorrido por FinanceW en Android. Saldo disponible, gastos por categoría y avance de una meta de ahorro."></a>
+  <a href="https://raw.githubusercontent.com/uv3doble/FinanceW/refs/heads/main/docs/media/FinanceW.mp4"><img src="docs/media/financew.webp" width="100%" alt="Recorrido por FinanceW en Android. Saldo disponible, gastos por categoría y avance de una meta de ahorro."></a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/uv3doble/FinanceW/main/docs/media/FinanceW.mp4"><strong>Descargar video con sonido (28 s · 1080p)</strong></a> &nbsp; · &nbsp;
+  <a href="https://raw.githubusercontent.com/uv3doble/FinanceW/refs/heads/main/docs/media/FinanceW.mp4"><strong>Descargar video con sonido (28 s · 1080p)</strong></a> &nbsp; · &nbsp;
   <a href="docs/BUILD.md"><strong>Compilar para Android</strong></a> &nbsp; · &nbsp;
   <a href="PRIVACY.md">Privacidad</a> &nbsp; · &nbsp;
   <a href="docs/README.en.md">English</a>
