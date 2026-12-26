@@ -1,0 +1,26 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.financew.auth'
+version = '1.0.0'
+
+android {
+  namespace 'com.financew.auth'
+}
+
+dependencies {
+  implementation 'com.nimbusds:nimbus-jose-jwt:10.9.1'
+  constraints {
+    implementation('com.google.code.gson:gson:2.13.2') {
+      because 'GHSA-4jrv-ppp4-jm57'
+    }
+    implementation('com.google.guava:guava:33.7.2-android') {
+      because 'GHSA-xxph-c9ww-hj94'
+    }
+    implementation('commons-io:commons-io:2.20.0') {
+      because 'GHSA-78wr-2p64-hpwj and GHSA-gwrp-pvrq-jmwv'
+    }
+  }
+}

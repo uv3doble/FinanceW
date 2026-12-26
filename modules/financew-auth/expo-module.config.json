@@ -1,0 +1,6 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": ["com.financew.auth.FinanceWAuthModule", "com.financew.auth.FinanceWSpeechModule"]
+  }
+}

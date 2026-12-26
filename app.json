@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "FinanceW",
+    "slug": "financew",
+    "version": "1.3.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#082E30",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "app.financew.personalfinance",
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.CAMERA"
+      ],
+      "versionCode": 7
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Permite a FinanceW verificar tu identidad para desbloquear la aplicación."
+        }
+      ],
+      "expo-secure-store",
+      "expo-sharing",
+      ["expo-camera", {
+        "cameraPermission": "Permite a FinanceW escanear el QR para conectar ChatGPT.",
+        "microphonePermission": false,
+        "recordAudioAndroid": false
+      }]
+    ],
+    "scheme": "financew"
+  }
+}
