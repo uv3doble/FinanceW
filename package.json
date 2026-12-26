@@ -1,6 +1,7 @@
 {
   "name": "financew",
   "version": "1.3.0",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "expo-router/entry",
   "dependencies": {
     "@expo/vector-icons": "^15.0.2",

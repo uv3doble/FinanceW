@@ -1,21 +1,81 @@
-The MIT License (MIT)
+FinanceW · Licencia de uso personal no comercial
+Versión 1.0 · Copyright © 2026 uv3doble
 
-Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+1. Alcance
+Esta licencia cubre el código, la documentación y los recursos originales de
+FinanceW que la acompañan, tanto en su forma original como modificada. Los
+componentes de terceros conservan sus propias licencias, entre ellos Expo
+(docs/licenses/Expo-MIT.txt) y Outfit (assets/fonts/Outfit-OFL.txt).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. Uso permitido
+El titular te concede, como persona física, un permiso gratuito, mundial, no
+exclusivo e intransferible para descargar, estudiar, copiar, modificar, compilar,
+instalar y ejecutar FinanceW exclusivamente para tu uso personal y no comercial.
+Puedes hacer copias de respaldo, usar un servicio de compilación privado para
+ese fin y proponer mejoras al proyecto original. Conserva esta licencia y los
+avisos de autoría en las copias del código.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+3. Límites
+Sin autorización previa y escrita del titular, queda prohibido lo siguiente.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+- Vender, revender, alquilar, sublicenciar o explotar comercialmente FinanceW,
+  en todo o en parte, incluso si cambias su nombre, diseño o código.
+- Cobrar por su descarga, instalación, acceso o uso, financiarlo con publicidad
+  o integrarlo en un producto o servicio comercial.
+- Redistribuir el código o las compilaciones, incluso gratuitamente, o publicar
+  la aplicación en tiendas o sitios de descarga. Puedes compartir el enlace
+  al repositorio original.
+
+Estas condiciones respetan los derechos que la ley no permita restringir y los
+permisos que otorgan los términos de GitHub para los repositorios públicos,
+incluida la posibilidad de crear una bifurcación en GitHub.
+
+4. Condiciones generales
+El titular se reserva los derechos no concedidos expresamente. Si incumples
+estas condiciones, termina el permiso que te concede esta licencia. En la medida
+permitida por la ley, FinanceW se ofrece tal cual, sin garantías, y el titular
+no responde por daños derivados del uso o de la imposibilidad de usarlo.
+
+La versión en español prevalece en caso de discrepancia con la traducción.
+
+---
+
+FinanceW · Personal Noncommercial License
+Version 1.0 · Copyright © 2026 uv3doble
+
+1. Scope
+This license covers the original FinanceW code, documentation and assets
+accompanying it, in original and modified form. Third-party components retain
+their own licenses, including Expo (docs/licenses/Expo-MIT.txt) and Outfit
+(assets/fonts/Outfit-OFL.txt).
+
+2. Permitted use
+The copyright holder grants you, as an individual, a free, worldwide,
+nonexclusive, nontransferable license to download, study, copy, modify, build,
+install and run FinanceW solely for your personal, noncommercial use. You may
+make backups, use a private build service for that purpose and submit changes
+to the original project. Keep this license and attribution notices in copies
+of the source code.
+
+3. Limits
+Without the copyright holder's prior written permission, you may not do any
+of the following.
+
+- Sell, resell, rent, sublicense or commercially exploit FinanceW in whole or
+  in part, even if you change the name, design or code.
+- Charge for downloads, installation, access or use, monetize it through ads,
+  or incorporate it into a commercial product or service.
+- Redistribute source code or builds, even free of charge, or publish the app
+  on app stores or download sites. You may share the original repository link.
+
+These conditions preserve rights that cannot be restricted by law and the
+permissions granted by GitHub's terms for public repositories, including the
+ability to fork the project on GitHub.
+
+4. General terms
+The copyright holder reserves all rights not expressly granted. Your permission
+under this license ends if you breach these terms. To the extent permitted by
+law, FinanceW is provided as is, without warranties, and the copyright holder
+is not liable for damages arising from use or inability to use the software.
+
+The Spanish text governs if this translation differs from it.

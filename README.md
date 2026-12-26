@@ -15,6 +15,8 @@
 
 **Android** &nbsp; · &nbsp; Español e inglés &nbsp; · &nbsp; DOP, USD y EUR &nbsp; · &nbsp; Seis temas de color
 
+**[Gratis para uso personal](LICENSE)**. Puedes compilar y modificar FinanceW para ti. Se prohíben la venta, la reventa y cualquier otro uso comercial, incluso de versiones modificadas.
+
 ## Un mes en cuatro pantallas
 
 <p align="center">
@@ -56,4 +58,6 @@ Los registros se guardan en el dispositivo. Puedes configurar PIN o biometría y
 
 ## Licencias
 
-El código se distribuye bajo la [licencia MIT](LICENSE). La tipografía [Outfit](assets/fonts/README.md) se incluye bajo la [SIL Open Font License](assets/fonts/Outfit-OFL.txt).
+La [licencia de FinanceW](LICENSE) limita el uso a fines personales y no comerciales. Para compartir la app, envía el enlace a este repositorio. La redistribución del código o del APK requiere autorización, salvo las excepciones de la licencia.
+
+Los componentes de terceros conservan sus licencias, entre ellas la [MIT de Expo](docs/licenses/Expo-MIT.txt) y la [SIL Open Font License de Outfit](assets/fonts/Outfit-OFL.txt).

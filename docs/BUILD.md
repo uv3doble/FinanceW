@@ -16,7 +16,7 @@ npm ci
 2. Conecta tu teléfono por USB, habilita la depuración y autoriza la computadora. También puedes iniciar un emulador.
 3. Ejecuta `npm run android`. Expo genera el proyecto nativo y abre la app de desarrollo. Para volver a iniciar Metro usa `npm start`.
 
-Para ejecutar una compilación local en modo release con el dispositivo conectado, usa `npx expo run:android --variant release`. Para distribuir tu propia versión administra tu firma con las [herramientas de Android](https://developer.android.com/studio/publish/app-signing). Conserva la clave fuera del repositorio.
+Para ejecutar una compilación local en modo release con el dispositivo conectado, usa `npx expo run:android --variant release`. Para actualizar tu instalación personal, conserva la misma clave de firma fuera del repositorio. Consulta las [herramientas de firma de Android](https://developer.android.com/studio/publish/app-signing) y la [licencia de uso personal](../LICENSE).
 
 ## Crear tu propio APK con Expo
 
